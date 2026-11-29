@@ -14,6 +14,7 @@ Full portfolio, projects & more → **[zenqst.tech](https://zenqst.tech)**
 - **[YnisonSync](https://www.zenqst.tech/projects)** — Web service for scrobbling tracks from Yandex Music to Last.fm with granular metadata, album, and feat. formatting (`TypeScript`, `React`).
 - **[KasperSMM](https://www.zenqst.tech/projects)** — Telegram bot for media communities: automated watermarking, template image generation, and LLM post rewriting (`Python`, `aiogram`).
 - **[ST-Bank](https://github.com/zenqst/ST-Bank)** — Telegram bot with a virtual financial ecosystem: multi-currency exchange (`RUB`, `ST`, `V`), live rate charts, and lootboxes (`Python`, `aiogram`).
+- **[reshis-avia](https://github.com/zenqst/reshis-avia)** — Flight demand forecasting & dynamic pricing analytics app: quantile-based optimal ticket pricing, revenue simulation, and custom session auth (`Next.js`, `TypeScript`, `PostgreSQL`).
 
 ---
 
