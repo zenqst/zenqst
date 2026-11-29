@@ -10,10 +10,10 @@ Full portfolio, projects & more → **[zenqst.tech](https://zenqst.tech)**
 
 ### Selected Projects
 
-- **[rxdev](https://github.com/rxgodev/rxdev)** — CLI tool for flexible AI-assisted workflows: provider switching, automated PR reviews, and commit generation (`Node.js`, `CLI`).
-- **[YnisonSync](https://www.zenqst.tech/projects)** — Music activity sync utility and backend service powering live status integrations (`Python`, `API`).
-- **[KasperSMM](https://www.zenqst.tech/projects)** — Automation bot for media communities: watermark processing, template image generation, and scheduling (`Python`, `aiogram`).
-- **[ST-Bank](https://github.com/zenqst/ST-Bank)** — Fullstack banking platform prototype with automated quality gates and CI/CD (`TypeScript`, `PostgreSQL`).
+- **[rxdev](https://github.com/rxgodev/rxdev)** — CLI tool for AI-assisted Git workflows: provider switching, commit & release generation, PR reviews, and sensitive file checks (`Node.js`, `CLI`).
+- **[YnisonSync](https://www.zenqst.tech/projects)** — Web service for scrobbling tracks from Yandex Music to Last.fm with granular metadata, album, and feat. formatting (`TypeScript`, `React`).
+- **[KasperSMM](https://www.zenqst.tech/projects)** — Telegram bot for media communities: automated watermarking, template image generation, and LLM post rewriting (`Python`, `aiogram`).
+- **[ST-Bank](https://github.com/zenqst/ST-Bank)** — Telegram bot with a virtual financial ecosystem: multi-currency exchange (`RUB`, `ST`, `V`), live rate charts, and lootboxes (`Python`, `aiogram`).
 
 ---
 
