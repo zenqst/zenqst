@@ -1,9 +1,6 @@
 
 ### Hey, I'm Ilya (`zenqst`)
-
-Backend developer with a fullstack edge. I build web services,
-CLI tools, and automation systems with TypeScript and Python,
-powered by Docker and CI/CD.
+Backend developer with a full-stack edge. I build web services, CLI tools, and automation systems with TypeScript and Python, with a focus on reliability and developer experience.
 
 Portfolio & more → **[zenqst.tech](https://zenqst.tech)**
 
