@@ -1,7 +1,7 @@
 
 ### Hey, I'm Ilya (`zenqst`)
 
-Backend developer with a full-stack edge. I build web services, CLI tools, and automation systems with TypeScript and Python, with a focus on reliability and developer experience.
+Backend developer with a full-stack edge. I build web services, CLI tools, and automation systems with Python and TypeScript, with a focus on reliability and developer experience.
 
 Portfolio & more → **[zenqst.tech](https://zenqst.tech)**
 
