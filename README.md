@@ -1,5 +1,6 @@
 
 ### Hey, I'm Ilya (`zenqst`)
+
 Backend developer with a full-stack edge. I build web services, CLI tools, and automation systems with TypeScript and Python, with a focus on reliability and developer experience.
 
 Portfolio & more → **[zenqst.tech](https://zenqst.tech)**
@@ -17,14 +18,17 @@ Portfolio & more → **[zenqst.tech](https://zenqst.tech)**
 ---
 
 ### Core Stack
-
-![TypeScript](./assets/badges/typescript.svg)
 ![Python](./assets/badges/python.svg)
+![TypeScript](./assets/badges/typescript.svg)
 ![Node.js](./assets/badges/nodedotjs.svg)
-![NestJS](./assets/badges/nestjs.svg)
+![FastAPI](./assets/badges/fastapi.svg)
+![aiogram](./assets/badges/aiogram.svg)
+![React](./assets/badges/react.svg)  
 ![PostgreSQL](./assets/badges/postgresql.svg)
 ![Redis](./assets/badges/redis.svg)
+![SQLite](./assets/badges/sqlite.svg)
 ![Docker](./assets/badges/docker.svg)
-![Nginx](./assets/badges/nginx.svg)
 ![GitHub Actions](./assets/badges/githubactions.svg)
 ![Linux](./assets/badges/linux.svg)
+
+Full tech stack → **[zenqst.tech](https://zenqst.tech)**
